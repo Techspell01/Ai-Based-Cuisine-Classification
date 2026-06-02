@@ -65,6 +65,3 @@ streamlit run cuisine_app.py
 * **Data Cleaning:** Before uploading, ensure there are no extra spaces in your `Cuisines` column (e.g., `" Italian"` vs `"Italian"`), as this will cause them to be treated as different categories.
 * **Filtering:** Use the sidebar to filter by `Price range` to see which cuisines offer the best value for money in a specific region.
 
----
-
-Do you have a specific cuisine or region you are planning to focus your analysis on, or would you like me to help you modify the code to handle multiple-cuisine columns more effectively?
